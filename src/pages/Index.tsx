@@ -1,9 +1,9 @@
 import React, { useState, useMemo } from 'react';
-import { Header } from '@/components/header';
-import { TodoForm } from '@/components/todo-form';
-import { TodoItem } from '@/components/todo-item';
-import { TodoStats } from '@/components/todo-stats';
-import { TodoFilters } from '@/components/todo-filters';
+import { Header } from '@/components/Header';
+import { TodoForm } from '@/components/TodoForm';
+import { TodoItem } from '@/components/TodoItem';
+import { TodoStats } from '@/components/TodoStats';
+import { TodoFilters } from '@/components/TodoFilters';
 import { useTodos } from '@/hooks/use-todos';
 import { MadeWithApplaa } from '@/components/made-with-applaa';
 import { showSuccess, showError } from '@/utils/toast';

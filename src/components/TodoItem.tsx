@@ -3,8 +3,8 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Checkbox } from '@/components/ui/checkbox';
-import { Todo } from '../data/todos';
-import { TodoForm } from './todo-form';
+import { Todo } from '@/data/todos';
+import { TodoForm } from '@/components/TodoForm';
 import { Edit, Trash2, Calendar, Clock } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
